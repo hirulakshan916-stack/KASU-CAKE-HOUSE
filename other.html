@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Other Delights - Kasu Cake Shop</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B6B',
+                        secondary: '#FFD93D',
+                        dark: '#2D3748',
+                        light: '#F7FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        script: ['Dancing Script', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-gray-800 bg-light">
+
+    <!-- Navbar (Same as Index) -->
+    <nav class="bg-white shadow-lg fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-birthday-cake text-primary text-3xl mr-2"></i>
+                        <span class="font-script text-3xl font-bold text-gray-800">Kasu<span
+                                class="text-primary">Cakes</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition">Home</a>
+                    <a href="wedding.html" class="text-gray-600 hover:text-primary transition">Wedding Cakes</a>
+                    <a href="birthday.html" class="text-gray-600 hover:text-primary transition">Birthday Cakes</a>
+                    <a href="other.html" class="text-primary font-semibold hover:text-primary transition">Other
+                        Delights</a>
+                    <a href="contact.html"
+                        class="bg-primary text-white px-5 py-2 rounded-full hover:bg-red-500 transition shadow-md">Contact
+                        Us</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button outline-none text-gray-600 hover:text-primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden mobile-menu md:hidden bg-white border-t border-gray-100">
+            <a href="index.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Home</a>
+            <a href="wedding.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Wedding Cakes</a>
+            <a href="birthday.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Birthday Cakes</a>
+            <a href="other.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-primary font-semibold">Other
+                Delights</a>
+            <a href="contact.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-green-50 to-teal-50 py-32 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-white opacity-40"></div>
+        <div class="relative z-10" data-aos="fade-up">
+            <h1 class="text-5xl font-bold text-gray-800 mb-4">Sweet <span class="text-primary font-script">Treats</span>
+                & More</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto px-4">From gourmet cupcakes to delicate pastries, explore
+                our other delicious offerings.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section 1: Cupcakes -->
+            <div class="mb-20">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 border-l-4 border-primary pl-4" data-aos="fade-right">
+                    Gourmet Cupcakes</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center group cursor-pointer" data-aos="zoom-in">
+                        <div class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-4 shadow-md">
+                            <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcf8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Cupcake"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="font-bold text-lg">Red Velvet</h3>
+                        <p class="text-sm text-gray-500">RS. 350</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-4 shadow-md">
+                            <img src="https://images.unsplash.com/photo-1599785209796-786432b228bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Cupcake"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="font-bold text-lg">Vanilla Bean</h3>
+                        <p class="text-sm text-gray-500">RS. 300</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-4 shadow-md">
+                            <img src="https://images.unsplash.com/photo-1519869325930-281384150729?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Cupcake"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="font-bold text-lg">Double Choco</h3>
+                        <p class="text-sm text-gray-500">RS. 380</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-4 shadow-md">
+                            <img src="https://images.unsplash.com/photo-1627881963421-d3186620cbd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Cupcake"
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="font-bold text-lg">Strawberry Bliss</h3>
+                        <p class="text-sm text-gray-500">RS. 350</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Pastries & Tarts -->
+            <div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 border-l-4 border-secondary pl-4"
+                    data-aos="fade-right">French Pastries</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition"
+                        data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Macarons" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl mb-2">Assorted Macarons</h3>
+                            <p class="text-gray-600 text-sm mb-3">A box of 12 colorful, melt-in-your-mouth French
+                                macarons.</p>
+                            <span class="text-primary font-bold">RS. 2,500 / box</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition"
+                        data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Eclairs" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl mb-2">Chocolate Eclairs</h3>
+                            <p class="text-gray-600 text-sm mb-3">Filled with rich custard and topped with dark
+                                chocolate.</p>
+                            <span class="text-primary font-bold">RS. 400 each</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition"
+                        data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Fruit Tart" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl mb-2">Fresh Fruit Tarts</h3>
+                            <p class="text-gray-600 text-sm mb-3">Crispy crust filled with cream and topped with
+                                seasonal fruits.</p>
+                            <span class="text-primary font-bold">RS. 450 each</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer (Same as Index) -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-birthday-cake text-primary text-2xl mr-2"></i>
+                        <span class="font-script text-2xl font-bold">Kasu<span class="text-primary">Cakes</span></span>
+                    </div>
+                    <p class="text-gray-400 mb-6">Crafting the finest cakes for all your special moments.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b-2 border-primary inline-block pb-2">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+                        <li><a href="wedding.html" class="hover:text-primary transition">Wedding Cakes</a></li>
+                        <li><a href="birthday.html" class="hover:text-primary transition">Birthday Cakes</a></li>
+                        <li><a href="other.html" class="hover:text-primary transition">Other Delights</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b-2 border-primary inline-block pb-2">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li>Custom Cake Design</li>
+                        <li>Wedding Consultations</li>
+                        <li>Doorstep Delivery</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b-2 border-primary inline-block pb-2">Contact Info</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-primary"></i> 123
+                            Cake Street, Colombo 03</li>
+                        <li class="flex items-center"><i class="fas fa-phone-alt mr-3 text-primary"></i> +94 77 123 4567
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3 text-primary"></i>
+                            hello@kasucakes.lk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 KasuCakes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        const btn = document.querySelector('button.mobile-menu-button');
+        const menu = document.querySelector('.mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

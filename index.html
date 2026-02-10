@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasu Cake Shop - Best Cakes in Town</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B6B',
+                        secondary: '#FFD93D',
+                        dark: '#2D3748',
+                        light: '#F7FAFC',
+                        accent: '#4FD1C5'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        script: ['Dancing Script', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-light">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-birthday-cake text-primary text-3xl mr-2"></i>
+                        <span class="font-script text-3xl font-bold text-gray-800">Kasu<span
+                                class="text-primary">Cakes</span></span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-primary font-semibold hover:text-primary transition">Home</a>
+                    <a href="wedding.html" class="text-gray-600 hover:text-primary transition">Wedding Cakes</a>
+                    <a href="birthday.html" class="text-gray-600 hover:text-primary transition">Birthday Cakes</a>
+                    <a href="other.html" class="text-gray-600 hover:text-primary transition">Other Delights</a>
+                    <a href="contact.html"
+                        class="bg-primary text-white px-5 py-2 rounded-full hover:bg-red-500 transition shadow-md transform hover:scale-105">Contact
+                        Us</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button outline-none text-gray-600 hover:text-primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden mobile-menu md:hidden bg-white border-t border-gray-100">
+            <a href="index.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-primary font-semibold">Home</a>
+            <a href="wedding.html" class="block py-4 px-6 text-sm hover:bg-gray-50">Wedding Cakes</a>
+            <a href="birthday.html" class="block py-4 px-6 text-sm hover:bg-gray-50">Birthday Cakes</a>
+            <a href="other.html" class="block py-4 px-6 text-sm hover:bg-gray-50">Other Delights</a>
+            <a href="contact.html" class="block py-4 px-6 text-sm hover:bg-gray-50">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center justify-center text-center px-4 relative">
+        <div class="relative z-10" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 drop-shadow-lg">Make Your Special Day <br><span
+                    class="text-primary font-script">Unforgettable</span></h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-10 max-w-2xl mx-auto">Delicious, handcrafted cakes for
+                weddings, birthdays, and every celebration in between.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#featured"
+                    class="bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-red-500 transition shadow-lg transform hover:scale-105 text-lg">View
+                    Our Cakes</a>
+                <a href="contact.html"
+                    class="bg-white text-gray-800 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition shadow-lg transform hover:scale-105 text-lg">Order
+                    Now</a>
+            </div>
+        </div>
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#featured" class="text-white text-2xl"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose <span class="text-primary font-script">Kasu
+                        Cakes</span>?</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="text-center p-8 rounded-2xl hover:shadow-xl transition duration-300 border border-gray-100"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6 text-primary text-2xl">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Made with Love</h3>
+                    <p class="text-gray-600">Every cake is handcrafted with passion and attention to detail, ensuring it
+                        tastes as good as it looks.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="text-center p-8 rounded-2xl hover:shadow-xl transition duration-300 border border-gray-100"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6 text-secondary text-2xl">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Premium Ingredients</h3>
+                    <p class="text-gray-600">We use only the finest ingredients - real butter, fresh cream, and
+                        high-quality chocolates.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="text-center p-8 rounded-2xl hover:shadow-xl transition duration-300 border border-gray-100"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 text-green-500 text-2xl">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fast Delivery</h3>
+                    <p class="text-gray-600">Reliable delivery service to ensure your cake arrives fresh and on time for
+                        your special event.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section id="featured" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our <span
+                        class="text-primary font-script">Specialties</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Choose from our wide range of delicious cakes designed for
+                    every occasion.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Category 1: Wedding -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer" data-aos="zoom-in"
+                    onclick="location.href='wedding.html'">
+                    <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Wedding Cakes"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Wedding Cakes</h3>
+                        <p class="text-gray-200 text-sm mb-4">Elegant designs for your big day.</p>
+                        <span class="text-primary font-bold group-hover:underline">Explore &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Category 2: Birthday -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer" data-aos="zoom-in"
+                    data-aos-delay="100" onclick="location.href='birthday.html'">
+                    <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Birthday Cakes"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Birthday Cakes</h3>
+                        <p class="text-gray-200 text-sm mb-4">Fun and colorful celebration cakes.</p>
+                        <span class="text-primary font-bold group-hover:underline">Explore &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Category 3: Other -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer" data-aos="zoom-in"
+                    data-aos-delay="200" onclick="location.href='other.html'">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Other Delights"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Other Delights</h3>
+                        <p class="text-gray-200 text-sm mb-4">Cupcakes, pastries, and more.</p>
+                        <span class="text-primary font-bold group-hover:underline">Explore &rarr;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Happy <span
+                        class="text-primary font-script">Customers</span></h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"The wedding cake was absolutely stunning! Not only did it look
+                        beautiful, but it tasted amazing. Everyone asked where we got it from. Thank you Kasu Cakes!"
+                    </p>
+                    <div class="flex items-center">
+                        <div
+                            class="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center text-gray-500 font-bold mr-4">
+                            AK</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Amila & Kasuni</h4>
+                            <p class="text-sm text-gray-500">Colombo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Ordered a superhero cake for my son's birthday. The design was
+                        perfect and the chocolate flavor was rich and moist. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <div
+                            class="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center text-gray-500 font-bold mr-4">
+                            DP</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Dilshan Perera</h4>
+                            <p class="text-sm text-gray-500">Gampaha</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-primary text-white text-center">
+        <div class="max-w-4xl mx-auto px-4" data-aos="zoom-in">
+            <h2 class="text-4xl font-bold mb-6">Ready to Order Your Dream Cake?</h2>
+            <p class="text-xl mb-10 opacity-90">Contact us today to discuss your requirements. We bring your sweet
+                dreams to life!</p>
+            <a href="contact.html"
+                class="bg-white text-primary px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg transform hover:scale-105 inline-block">Contact
+                Us Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-birthday-cake text-primary text-2xl mr-2"></i>
+                        <span class="font-script text-2xl font-bold">Kasu<span class="text-primary">Cakes</span></span>
+                    </div>
+                    <p class="text-gray-400 mb-6">Crafting the finest cakes for all your special moments. Quality,
+                        Taste, and Beauty in every bite.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b-2 border-primary inline-block pb-2">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+                        <li><a href="wedding.html" class="hover:text-primary transition">Wedding Cakes</a></li>
+                        <li><a href="birthday.html" class="hover:text-primary transition">Birthday Cakes</a></li>
+                        <li><a href="other.html" class="hover:text-primary transition">Other Delights</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b-2 border-primary inline-block pb-2">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li>Custom Cake Design</li>
+                        <li>Wedding Consultations</li>
+                        <li>Doorstep Delivery</li>
+                        <li>Corporate Orders</li>
+                        <li>Dessert Tables</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b-2 border-primary inline-block pb-2">Contact Info</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-primary"></i> 123
+                            Cake Street, Colombo 03, Sri Lanka</li>
+                        <li class="flex items-center"><i class="fas fa-phone-alt mr-3 text-primary"></i> +94 77 123 4567
+                        </li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3 text-primary"></i>
+                            hello@kasucakes.lk</li>
+                        <li class="flex items-center"><i class="fas fa-clock mr-3 text-primary"></i> Mon - Sat: 9:00 AM
+                            - 7:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 KasuCakes. All Rights Reserved. Designed by <span class="text-white">Your Name</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        // Mobile menu toggle
+        const btn = document.querySelector('button.mobile-menu-button');
+        const menu = document.querySelector('.mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-0');
+                navbar.classList.remove('py-2');
+            } else {
+                navbar.classList.remove('py-0');
+                navbar.classList.add('py-2');
+            }
+        });
+    </script>
+</body>
+
+</html>
